@@ -1,0 +1,94 @@
+[general]
+import = []
+
+[window]
+padding = { x = 10, y = 10 }
+opacity = 1.0
+decorations = "Full"
+dynamic_title = true
+
+[scrolling]
+history = 10000
+
+[font]
+size = 11.0
+
+[font.normal]
+family = "DejaVu Sans Mono"
+style = "Bold"
+
+[font.bold]
+family = "DejaVu Sans Mono"
+style = "Bold"
+
+[font.italic]
+family = "DejaVu Sans Mono"
+style = "Bold"
+
+# Green phosphor CRT retro theme
+[colors.primary]
+background = "#3a3a3a"
+foreground = "#33ff66"
+dim_foreground = "#1f9a3a"
+
+[colors.cursor]
+text = "#3a3a3a"
+cursor = "#33ff66"
+
+[colors.vi_mode_cursor]
+text = "#3a3a3a"
+cursor = "#66ff99"
+
+[colors.selection]
+text = "#3a3a3a"
+background = "#33ff66"
+
+[colors.search.matches]
+foreground = "#0a0a0a"
+background = "#66ff99"
+
+[colors.search.focused_match]
+foreground = "#0a0a0a"
+background = "#ffcc33"
+
+[colors.normal]
+black   = "#0a0a0a"
+red     = "#ff5f5f"
+green   = "#33ff66"
+yellow  = "#ffcc33"
+blue    = "#33ccff"
+magenta = "#ff66cc"
+cyan    = "#66ffcc"
+white   = "#b3b3b3"
+
+[colors.bright]
+black   = "#3a3a3a"
+red     = "#ff8080"
+green   = "#66ff99"
+yellow  = "#ffe066"
+blue    = "#66ddff"
+magenta = "#ff99dd"
+cyan    = "#99ffdd"
+white   = "#f2f2f2"
+
+[cursor]
+style = { shape = "Block", blinking = "On" }
+blink_interval = 500
+blink_timeout = 0
+unfocused_hollow = true
+
+[bell]
+animation = "Linear"
+duration = 0
+
+[selection]
+save_to_clipboard = true
+
+[mouse]
+hide_when_typing = true
+
+[terminal]
+osc52 = "CopyPaste"
+
+[terminal.shell]
+program = "/bin/bash"

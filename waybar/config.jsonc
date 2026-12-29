@@ -1,0 +1,57 @@
+{
+  "layer": "top",
+  "position": "bottom",
+  "height": 28,
+  "margin-top": 0,
+  "margin-left": 0,
+  "margin-right": 0,
+  "spacing": 8,
+
+  "modules-left": ["custom/start", "sway/workspaces"],
+  "modules-center": ["clock"],
+  "modules-right": ["pulseaudio", "custom/mem", "custom/date"],
+
+  "sway/workspaces": {
+    "disable-scroll": true,
+    "all-outputs": true,
+    "format": "{name}",
+    "persistent-workspaces": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    }
+  },
+
+  "clock": {
+    "interval": 60,
+    "format": "{:%H:%M}",
+    "tooltip": false
+  },
+
+  "pulseaudio": {
+    "format": "VOL {volume}%",
+    "format-muted": "VOL mute",
+    "tooltip": false,
+    "on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle"
+  },
+
+  "custom/mem": {
+    "exec": "free -b | awk 'NR==2 {printf \"MEM %d%%\", ($3/$2)*100}'",
+    "interval": 5,
+    "tooltip": false
+  },
+
+  "custom/start": {
+    "format": "START",
+    "tooltip": false,
+    "on-click": "anyrun"
+  },
+
+  "custom/date": {
+    "exec": "date '+%a %d %b'",
+    "interval": 60,
+    "tooltip": false
+  }
+}

@@ -1,0 +1,103 @@
+/* Retro 1990s (Win95-ish) */
+* {
+  font-family: "DejaVu Sans", "DejaVu Sans Mono", "JetBrainsMono Nerd Font", sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  min-height: 0;
+  border-radius: 0;
+  box-shadow: none;
+  text-shadow: none;
+}
+
+window#waybar {
+  background: #c0c0c0;
+  color: #000000;
+  border-top: 2px solid #ffffff;
+  border-bottom: 2px solid #404040;
+}
+
+tooltip {
+  background: #ffffe1;
+  color: #000000;
+  border: 1px solid #000000;
+  border-radius: 0;
+}
+
+#custom-start {
+  background: #c0c0c0;
+  color: #000000;
+  padding: 0 12px;
+  margin: 3px 4px 3px 2px;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-bottom: 2px solid #404040;
+  border-right: 2px solid #404040;
+}
+
+#custom-start:hover {
+  background: #d4d0c8;
+}
+
+#workspaces {
+  background: transparent;
+  padding: 0 2px;
+  margin: 2px 2px;
+  border: none;
+}
+
+#workspaces button {
+  padding: 0 10px;
+  margin: 2px 1px;
+  color: #000000;
+  background: #c0c0c0;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-bottom: 2px solid #404040;
+  border-right: 2px solid #404040;
+}
+
+#workspaces button:hover {
+  background: #d4d0c8;
+  color: #000000;
+}
+
+#workspaces button.focused,
+#workspaces button.active {
+  color: #000000;
+  background: #b0b0b0;
+  border-top: 2px solid #404040;
+  border-left: 2px solid #404040;
+  border-bottom: 2px solid #ffffff;
+  border-right: 2px solid #ffffff;
+}
+
+#workspaces button.urgent {
+  color: #ffffff;
+  background: #800000;
+  border-top: 2px solid #ff8080;
+  border-left: 2px solid #ff8080;
+  border-bottom: 2px solid #400000;
+  border-right: 2px solid #400000;
+}
+
+#clock,
+#pulseaudio,
+#custom-mem,
+#custom-date {
+  background: #c0c0c0;
+  color: #000000;
+  padding: 0 10px;
+  margin: 4px 2px;
+  border-top: 2px solid #808080;
+  border-left: 2px solid #808080;
+  border-bottom: 2px solid #ffffff;
+  border-right: 2px solid #ffffff;
+}
+
+#clock {
+  color: #000000;
+}
+
+#pulseaudio.muted {
+  color: #808080;
+}

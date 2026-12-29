@@ -1,0 +1,83 @@
+/* Retro 1990s (Win95-ish) */
+* {
+  font-family: "DejaVu Sans", "DejaVu Sans Mono", monospace;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+window {
+  background: transparent;
+}
+
+box.main {
+  padding: 8px;
+  margin: 10px;
+  border-radius: 0;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-bottom: 2px solid #404040;
+  border-right: 2px solid #404040;
+  background-color: #c0c0c0;
+  box-shadow: none;
+}
+
+text {
+  min-height: 30px;
+  padding: 6px 8px;
+  border-radius: 0;
+  color: #000000;
+  background-color: #ffffff;
+  border-top: 2px solid #808080;
+  border-left: 2px solid #808080;
+  border-bottom: 2px solid #ffffff;
+  border-right: 2px solid #ffffff;
+}
+
+.matches {
+  background-color: #c0c0c0;
+  border-radius: 0;
+}
+
+box.plugin:first-child {
+  margin-top: 6px;
+}
+
+box.plugin.info {
+  min-width: 200px;
+}
+
+list.plugin {
+  background-color: #c0c0c0;
+}
+
+label.match {
+  color: #000000;
+  padding: 2px 4px;
+}
+
+label.match.description {
+  font-size: 10px;
+  color: #404040;
+}
+
+label.plugin.info {
+  font-size: 12px;
+  color: #000000;
+}
+
+.match {
+  background: transparent;
+  padding: 2px 4px;
+}
+
+.match:selected {
+  background: #000080;
+}
+
+.match:selected label {
+  color: #ffffff;
+}
+
+.match:selected label.match.description {
+  color: #d4d0c8;
+}
