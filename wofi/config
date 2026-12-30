@@ -1,0 +1,12 @@
+show=drun
+prompt=Start
+width=460
+height=520
+location=bottom_left
+xoffset=4
+yoffset=-30
+allow_images=true
+image_size=24
+insensitive=true
+no_actions=true
+hide_scroll=true
